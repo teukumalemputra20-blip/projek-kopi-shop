@@ -1,0 +1,138 @@
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f2f2f2;
+  color: #333;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* ===== JUDUL ===== */
+h1, h2 {
+  margin-top: 0;
+  color: #6b3e26;
+}
+
+/* ===== LINK ===== */
+a {
+  color: #6b3e26;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #6b3e26;
+  color: #fff;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #8b4f36;
+}
+
+.btn-danger {
+  background: #c0392b;
+}
+
+.btn-danger:hover {
+  background: #e74c3c;
+}
+
+/* ===== FORM ===== */
+form label {
+  font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="password"],
+form input[type="number"],
+form textarea,
+form select {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+form textarea {
+  resize: vertical;
+}
+
+form button {
+  margin-top: 10px;
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th,
+table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+table th {
+  background: #f6f6f6;
+}
+
+table tr:hover {
+  background: #fafafa;
+}
+
+/* ===== LOGIN BOX ===== */
+.login-box {
+  max-width: 350px;
+  margin: 80px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ===== ALERT ===== */
+.alert {
+  padding: 10px;
+  background: #fce4e4;
+  color: #b71c1c;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+/* ===== IMAGE PREVIEW ===== */
+.img-preview {
+  max-width: 120px;
+  margin: 10px 0;
+  border-radius: 6px;
+}
